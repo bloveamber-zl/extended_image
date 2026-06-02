@@ -1,6 +1,6 @@
 name: extended_image
 description: Official extension image, support placeholder(loading)/ failed state, cache network, zoom/pan, photo view, slide out page, editor(crop,rotate,flip), painting etc.
-version: 8.2.0
+version: 8.3.1+fork.1
 repository: https://github.com/fluttercandies/extended_image
 issue_tracker: https://github.com/fluttercandies/extended_image/issues
 
@@ -13,6 +13,9 @@ dependencies:
   flutter:
     sdk: flutter
   meta: ^1.7.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
 dependency_overrides:
   # extended_image_library:
   #   path: ../extended_image_library
